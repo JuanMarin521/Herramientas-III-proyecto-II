@@ -1,0 +1,16 @@
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaPresentation.exe.config
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaPresentation.exe
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaPresentation.pdb
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaNegocio.dll
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaDatos.dll
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaNegocio.pdb
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\bin\Debug\CapaDatos.pdb
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.csproj.AssemblyReference.cache
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.Form1.resources
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.Properties.Resources.resources
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.csproj.GenerateResource.cache
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.csproj.CoreCompileInputs.cache
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPres.61CA4B63.Up2Date
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.exe
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.pdb
+C:\Users\Pablo\source\repos\Herramientas III\ThreeTierProject\CapaPresentation\obj\Debug\CapaPresentation.exe.config
